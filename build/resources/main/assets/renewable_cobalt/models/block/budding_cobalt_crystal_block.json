@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "renewable_cobalt:block/budding_cobalt_crystal_block"
+  }
+}

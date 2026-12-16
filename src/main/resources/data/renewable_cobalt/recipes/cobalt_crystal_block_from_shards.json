@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": {
+      "item": "tconstruct:cobalt_shard"
+    }
+  },
+  "result": {
+    "item": "renewable_cobalt:cobalt_crystal_block"
+  }
+}

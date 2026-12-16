@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "renewable_cobalt:block/cobalt_crystal_block"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="renewable_cobalt"
+version="1.0.0"
+displayName="Renewable Cobalt"
+description='''
+Adds cobalt crystals, budding cobalt, cobalt geodes and veins to the Nether,
+plus piglin bartering and Nether structure loot for Tinkers' Construct cobalt.
+'''
+
+[[dependencies.renewable_cobalt]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.renewable_cobalt]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.renewable_cobalt]]
+modId="tconstruct"
+mandatory=true
+versionRange="[3.7,)"
+ordering="AFTER"
+side="BOTH"

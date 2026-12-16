@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_features",
+  "biomes": "minecraft:basalt_deltas",
+  "features": [
+    "renewable_cobalt:cobalt_vein",
+    "renewable_cobalt:cobalt_vein_high",
+    "renewable_cobalt:cobalt_vein_low"
+  ],
+  "step": "underground_ores"
+}

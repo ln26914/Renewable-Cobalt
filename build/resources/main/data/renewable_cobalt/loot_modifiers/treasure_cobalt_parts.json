@@ -1,0 +1,18 @@
+{
+  "type": "renewable_cobalt:add_parts",
+  "conditions": [],
+  "tables": [
+    "minecraft:chests/bastion_treasure"
+  ],
+  "parts": [
+    "tconstruct:chestplate_plating",
+    "tconstruct:leggings_plating",
+    "tconstruct:boots_plating",
+    "tconstruct:helmet_plating"
+  ],
+  "include_other_addon_parts": false,
+  "chance": 0.35,
+  "min_parts": 1,
+  "max_parts": 2,
+  "material": "tconstruct:cobalt"
+}
