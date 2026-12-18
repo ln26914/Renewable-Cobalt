@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Minecraft dev environment
+run/
+runs/
+run-data/
+out/
+logs/
+crash-reports/
+eclipse/
+bin/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+local.properties
