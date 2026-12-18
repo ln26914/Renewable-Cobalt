@@ -1,6 +1,0 @@
-{
-  "type": "forge:add_features",
-  "biomes": "minecraft:basalt_deltas",
-  "features": "renewable_cobalt:cobalt_geode_high",
-  "step": "underground_decorations"
-}
