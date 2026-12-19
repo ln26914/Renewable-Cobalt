@@ -21,7 +21,7 @@ side="BOTH"
 [[dependencies.renewable_cobalt]]
 modId="minecraft"
 mandatory=true
-versionRange="[1.20.1)"
+versionRange="[1.20.1]"
 ordering="NONE"
 side="BOTH"
 
