@@ -4,22 +4,18 @@
     "features": [
       
       {
-        "feature": "renewable_cobalt:ore_cobalt_24",
-        "chance": 0.5
+        "feature": "renewable_cobalt:ore_cobalt_16",
+        "chance": 0.45
       },
       {
         "feature": "renewable_cobalt:ore_cobalt_32",
-        "chance": 0.2
+        "chance": 0.15
       },
       {
         "feature": "renewable_cobalt:ore_cobalt_64",
-        "chance": 0.1
-      },
-      {
-        "feature": "renewable_cobalt:supermassive_cobalt_vein",
         "chance": 0.005
       }
     ],
-    "default": "renewable_cobalt:ore_cobalt_48"
+    "default": "renewable_cobalt:ore_cobalt_24"
   }
 }
