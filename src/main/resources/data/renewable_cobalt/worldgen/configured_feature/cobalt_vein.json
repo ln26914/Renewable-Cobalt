@@ -2,15 +2,24 @@
   "type": "minecraft:random_selector",
   "config": {
     "features": [
+      
       {
-        "feature": "renewable_cobalt:ore_cobalt_16",
-        "chance": 0.3333333
+        "feature": "renewable_cobalt:ore_cobalt_24",
+        "chance": 0.5
       },
       {
         "feature": "renewable_cobalt:ore_cobalt_32",
-        "chance": 0.5
+        "chance": 0.2
+      },
+      {
+        "feature": "renewable_cobalt:ore_cobalt_64",
+        "chance": 0.1
+      },
+      {
+        "feature": "renewable_cobalt:supermassive_cobalt_vein",
+        "chance": 0.005
       }
     ],
-    "default": "renewable_cobalt:ore_cobalt_24"
+    "default": "renewable_cobalt:ore_cobalt_48"
   }
 }

@@ -2,5 +2,5 @@
   "type": "forge:add_features",
   "biomes": "#minecraft:is_nether",
   "features": "renewable_cobalt:cobalt_geode",
-  "step": "underground_decorations"
+  "step": "underground_decoration"
 }
