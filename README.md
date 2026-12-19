@@ -7,6 +7,8 @@ To build the mod, use JDK 17 and run `./gradlew build`.
 
 Run this mod alongside Mantle and Tinker's Construct 1.20.1.
 
+Many thanks to the one and only Xenon372 for making the budding cobalt crystal block and cobalt crystal block textures!
+
 # Why are you doing this? Isn't cobalt already renewable?
 
 The current ways to get cobalt are by mining and by finding (or bartering for) ancient tools which could have cobalt parts. Since gold is renewable and piglin bartering doesn't spend the piglins, cobalt is technically renewable. Though, the chances of getting an appreciable amount of cobalt are essentially nil.

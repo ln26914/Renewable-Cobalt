@@ -31,14 +31,12 @@ minecraft {
 sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 repositories {
-    maven { name = 'tterrag'; url = 'https://maven.tterrag.com/' }   // only needed if you add TC as a dev dependency
+    maven { name = "Progwml6 Maven"; url = "https://dvs1.progwml6.com/files/maven/" }
 }
 
 dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
-    // Tinkers' Construct is NOT a compile dependency: the addon only touches it through
-    // registry ids, NBT and (optional) reflection. To test in the dev environment, drop the
-    // Mantle + Tinkers' Construct 1.20.1 jars into ./run/mods/
+    // mods.toml already requires the mods, so there's not a worry to include them here
 }
 
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

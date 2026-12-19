@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="renewable_cobalt"
-version="1.0.0"
+version="1.1.0"
 displayName="Renewable Cobalt"
 description='''
 Adds cobalt crystals, budding cobalt, cobalt geodes and veins to the Nether,
